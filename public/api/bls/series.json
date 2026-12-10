@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T11:52:52Z",
+  "generated_at": "2026-12-10T14:46:42Z",
   "source": "U.S. Bureau of Labor Statistics, CPI-U (not seasonally adjusted)",
   "startyear": 1998,
   "series": [
@@ -2419,6 +2419,13 @@
           "value": 466.615,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 466.427,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -4853,6 +4860,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 1004.059,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -7285,6 +7299,13 @@
           "value": 657.09,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 655.517,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -9719,6 +9740,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 407.669,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -12151,6 +12179,13 @@
           "value": 446.736,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 447.974,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -14585,6 +14620,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 349.845,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -17017,6 +17059,13 @@
           "value": 47.525,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 48.21,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -19451,6 +19500,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 27.823,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -21883,6 +21939,13 @@
           "value": 30.374,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 29.959,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -24317,6 +24380,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 97.755,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -26750,6 +26820,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 336.04,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -29133,6 +29210,13 @@
           "value": 784.102,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 780.842,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -31567,6 +31651,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 362.607,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -33999,6 +34090,13 @@
           "value": 595.467,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 594.674,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -36433,6 +36531,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 146.807,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -38865,6 +38970,13 @@
           "value": 138.437,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 134.668,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -41299,6 +41411,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 287.552,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -43731,6 +43850,13 @@
           "value": 150.958,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 151.219,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -46165,6 +46291,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 613.78,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -48597,6 +48730,13 @@
           "value": 340.061,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 318.512,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -51031,6 +51171,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 333.358,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -53463,6 +53610,13 @@
           "value": 291.993,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 288.751,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -55897,6 +56051,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 287.939,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -58329,6 +58490,13 @@
           "value": 295.003,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 294.744,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -60763,6 +60931,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 339.968,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -63195,6 +63370,13 @@
           "value": 303.929,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 301.422,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -65629,6 +65811,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 323.556,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -68061,6 +68250,13 @@
           "value": 340.821,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 340.99,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -70495,6 +70691,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 125.943,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -72927,6 +73130,13 @@
           "value": 135.411,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 132.298,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -75361,6 +75571,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 109.705,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -77793,6 +78010,13 @@
           "value": 237.89,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 234.191,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -80227,6 +80451,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 351.159,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -82659,6 +82890,13 @@
           "value": 189.898,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 184.937,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -85093,6 +85331,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 180.994,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -87525,6 +87770,13 @@
           "value": 169.011,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 167.851,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -89959,6 +90211,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 167.188,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -92391,6 +92650,13 @@
           "value": 123.957,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 123.022,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -94825,6 +95091,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 326.49,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -97258,6 +97531,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 73.833,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -98690,6 +98970,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 51.001,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -100121,6 +100408,13 @@
           "value": 129.049,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 129.453,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -102555,6 +102849,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 353.273,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -104988,6 +105289,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 306.299,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -106420,6 +106728,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 152.307,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -107851,6 +108166,13 @@
           "value": 171.932,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 172.742,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -110285,6 +110607,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 433.96,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -112717,6 +113046,13 @@
           "value": 354.052,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 353.08,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -115151,6 +115487,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 156.795,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -116582,6 +116925,13 @@
           "value": 109.308,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 109.585,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -119016,6 +119366,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 406.511,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -121448,6 +121805,13 @@
           "value": 302.244,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 296.576,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -123882,6 +124246,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 332.825,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -126314,6 +126685,13 @@
           "value": 260.163,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 249.371,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -128748,6 +129126,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 246.16,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -131180,6 +131565,13 @@
           "value": 337.354,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 320.932,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -133614,6 +134006,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 317.516,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -135046,6 +135445,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 87.593,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -136477,6 +136883,13 @@
           "value": 160.678,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 161.294,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -138911,6 +139324,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 436.703,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -141343,6 +141763,13 @@
           "value": 286.755,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 287.563,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -143777,6 +144204,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 453.248,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -146209,6 +146643,13 @@
           "value": 443.368,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 444.972,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -148643,6 +149084,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 467.591,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -151075,6 +151523,13 @@
           "value": 450.276,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 450.834,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -153509,6 +153964,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 419.902,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -155941,6 +156403,13 @@
           "value": 449.901,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 450.945,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -158375,6 +158844,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 283.748,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -159806,6 +160282,13 @@
           "value": 131.395,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 130.262,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -162240,6 +162723,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 151.078,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -164672,6 +165162,13 @@
           "value": 123.748,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 119.113,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -167106,6 +167603,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 230.331,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -168537,6 +169041,13 @@
           "value": 34.751,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 34.495,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -170971,6 +171482,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 113.168,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -173404,6 +173922,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 123.876,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -174836,6 +175361,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 33.718,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -176267,6 +176799,13 @@
           "value": 163.435,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 162.307,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -178701,6 +179240,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 237.358,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -181133,6 +181679,13 @@
           "value": 128.878,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 126.749,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -183567,6 +184120,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 88.011,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -185999,6 +186559,13 @@
           "value": 35.704,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 35.408,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -188433,6 +189000,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 216.34,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -190865,6 +191439,13 @@
           "value": 319.657,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 323.557,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -193299,6 +193880,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 312.838,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -195731,6 +196319,13 @@
           "value": 68.907,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 69.152,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -198165,6 +198760,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 323.57,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -200597,6 +201199,13 @@
           "value": 301.812,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 301.305,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -203031,6 +203640,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 295.454,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -205463,6 +206079,13 @@
           "value": 136.859,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 134.249,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -207897,6 +208520,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 122.519,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -210329,6 +210959,13 @@
           "value": 114.449,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 110.909,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -212763,6 +213400,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 104.977,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -215195,6 +215839,13 @@
           "value": 162.628,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 159.125,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -217629,6 +218280,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 164.283,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -220061,6 +220719,13 @@
           "value": 142.2,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 138.244,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -222495,6 +223160,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 179.651,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -224927,6 +225599,13 @@
           "value": 233.714,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 230.205,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -227361,6 +228040,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 939.476,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -229793,6 +230479,13 @@
           "value": 298.926,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 298.388,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -232227,6 +232920,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 99.241,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -234659,6 +235359,13 @@
           "value": 400.85,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 402.163,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -237093,6 +237800,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 185.968,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -239525,6 +240239,13 @@
           "value": 377.385,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 379.917,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -241959,6 +242680,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 616.089,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -244391,6 +245119,13 @@
           "value": 90.259,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 90.99,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -246825,6 +247560,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 452.596,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -249257,6 +249999,13 @@
           "value": 188.581,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 189.617,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -251691,6 +252440,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 448.053,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -254123,6 +254879,13 @@
           "value": 175.294,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 175.681,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -256557,6 +257320,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 339.487,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -258989,6 +259759,13 @@
           "value": 59.834,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 59.92,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -261423,6 +262200,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 132.421,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -263855,6 +264639,13 @@
           "value": 85.108,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 84.356,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -266289,6 +267080,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 56.984,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -268722,6 +269520,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 116.937,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -271154,6 +271959,13 @@
           "value": 245.472,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 248.973,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -275734,6 +276546,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 459.384,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -278167,6 +278986,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 111.618,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -279935,6 +280761,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 130.481,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -281367,6 +282200,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 132.287,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -282798,6 +283638,13 @@
           "value": 112.332,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 113.669,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -285232,6 +286079,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 609.531,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -287664,6 +288518,13 @@
           "value": 121.326,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 120.282,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -290098,6 +290959,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 83.428,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -292530,6 +293398,13 @@
           "value": 27.624,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 26.939,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -294964,6 +295839,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 95.88,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -297396,6 +298278,13 @@
           "value": 246.472,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 246.373,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -299830,6 +300719,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 382.584,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -302262,6 +303158,13 @@
           "value": 180.688,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 176.441,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -304696,6 +305599,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 85.655,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -307129,6 +308039,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 71.497,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -309533,6 +310450,13 @@
           "value": 136.447,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 138.123,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -311967,6 +312891,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 107.423,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -314399,6 +315330,13 @@
           "value": 132.493,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 132.51,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -316833,6 +317771,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 170.417,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -319266,6 +320211,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 511.948,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -321684,6 +322636,13 @@
           "value": 427.724,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 429.059,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -324118,6 +325077,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 276.482,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -326550,6 +327516,13 @@
           "value": 97.831,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 101.266,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -328984,6 +329957,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 124.216,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -331416,6 +332396,13 @@
           "value": 384.431,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 341.99,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -333850,6 +334837,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 187.575,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -336283,6 +337277,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 474.429,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -338708,6 +339709,13 @@
           "value": 854.597,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 858.676,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -341142,6 +342150,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 217.605,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -343574,6 +344589,13 @@
           "value": 327.822,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 330.73,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -346008,6 +347030,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 152.344,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -348441,6 +349470,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 400.956,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -350873,6 +351909,13 @@
           "value": 230.267,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 231.811,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -355474,6 +356517,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 419.48,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -357906,6 +358956,13 @@
           "value": 256.127,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 256.035,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -360340,6 +361397,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 316.868,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -362773,6 +363837,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 470.61,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -365114,6 +366185,13 @@
           "value": 461.988,
           "period": "M09",
           "periodName": "September",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 467.544,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -367548,6 +368626,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 404.177,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -369980,6 +371065,13 @@
           "value": 318.843,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 319.096,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -372414,6 +373506,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 95.191,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -374846,6 +375945,13 @@
           "value": 195.85,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 194.73,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -377280,6 +378386,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 82.975,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -379712,6 +380825,13 @@
           "value": 142.047,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 139.277,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -382146,6 +383266,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 105.745,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -384578,6 +385705,13 @@
           "value": 112.557,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 108.789,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -387012,6 +388146,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 72.805,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -389444,6 +390585,13 @@
           "value": 117.738,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 117.474,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -391878,6 +393026,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 128.413,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -394310,6 +395465,13 @@
           "value": 85.756,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 86.77,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -396744,6 +397906,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 39.284,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -399176,6 +400345,13 @@
           "value": 141.18,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 139.777,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -401610,6 +402786,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 110.584,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -404042,6 +405225,13 @@
           "value": 74.936,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 75.116,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -406476,6 +407666,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 87.847,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -408908,6 +410105,13 @@
           "value": 75.794,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 74.869,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -411342,6 +412546,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 40.762,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -413774,6 +414985,13 @@
           "value": 47.989,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 46.811,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -416208,6 +417426,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 86.101,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -418640,6 +419865,13 @@
           "value": 131.791,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 131.444,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -421074,6 +422306,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 110.237,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -423506,6 +424745,13 @@
           "value": 160.438,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 157.984,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
@@ -425940,6 +427186,13 @@
           "period": "M10",
           "periodName": "October",
           "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 234.662,
+          "period": "M11",
+          "periodName": "November",
+          "footnotes": ""
         }
       ]
     },
@@ -428344,6 +429597,13 @@
           "value": 175.53,
           "period": "M10",
           "periodName": "October",
+          "footnotes": ""
+        },
+        {
+          "date": "2026-11",
+          "value": 175.522,
+          "period": "M11",
+          "periodName": "November",
           "footnotes": ""
         }
       ]
