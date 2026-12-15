@@ -1,28 +1,28 @@
 {
   "schema_version": "1.0",
   "method_version": "0.1",
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:49:50Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T19:48:40Z",
   "indices": {
     "R_M": {
-      "value": 0.0451,
+      "value": 0.0438,
       "unit": "USD/kWh",
-      "change_1d": -0.0009
+      "change_1d": -0.0013
     },
     "R_A": {
-      "value": 16.73,
+      "value": 16.74,
       "unit": "USD/kWh",
-      "change_1d": 0.03
+      "change_1d": 0.008
     },
     "Lambda": {
-      "value": 371.1,
+      "value": 382.4,
       "unit": "dimensionless",
-      "change_1d": 7.59
+      "change_1d": 11.31
     },
     "Omega": {
-      "value": 6.12,
+      "value": 6.15,
       "unit": "dimensionless",
-      "change_1d": 0.019
+      "change_1d": 0.03
     }
   },
   "sources": [
